@@ -1,0 +1,15 @@
+﻿
+
+1.  在 Keil 单步调试时，看 flashdata的值，先進入单步调试，如下操作：      //以MSPM0G3507为例
+
+      . 打开 Memory 窗口
+      在底部中间，在 Watch 1 旁边，有 Memory 1 标签页，点它
+
+      . 输入地址
+      在 Memory 窗口顶部的 Address:      输入flash的地址 0x00001000，回车
+
+
+
+
+
+
